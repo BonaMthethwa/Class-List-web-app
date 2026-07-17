@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+        <title>Remove Student</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Remove Student</h1>
+        <p>
+            Please enter student number of the student you want to remove
+        </p>
+        <form action="StudServlet.do" method="POST">
+            <table>
+                <tr>
+                    <td>Student Number: </td>
+                    <td><input type="text" name="studNum" required=""></td>
+                    <td><input type="hidden" name="op" value="remove"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="REMOVE STUDENT"></td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
